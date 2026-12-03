@@ -23,6 +23,7 @@ Página de muestra para vender **productos regionales** (dulces, quesillos, miel
 - Se creó `index.html`: página de una sola vista con portada, grilla de 6 productos regionales, categorías, sección «Nosotros», contacto y estilos de impresión.
 - Se validó el HTML: etiquetas balanceadas, sin anclas rotas y un único correo de contacto.
 - Los datos de contacto y los productos son de ejemplo: falta reemplazar el número de WhatsApp, los precios y las fotos reales.
+- Se cambió el nombre del sitio a **«El mejor sabor catamarqueño»** (título, encabezado y pie de página).
 
 ## Próximos pasos
 
