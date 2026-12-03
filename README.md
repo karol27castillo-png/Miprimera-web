@@ -29,3 +29,7 @@ Página de muestra para vender **productos regionales** (dulces, quesillos, miel
 1. Reemplazar el texto «completar número» por el WhatsApp real.
 2. Definir precios, stock y fotos de cada producto.
 3. Publicar el sitio con GitHub Pages.
+
+## Publicación
+
+Sitio online: **https://karol27castillo-png.github.io/Miprimera-web/** (rama `main`, carpeta `/ (root)`).

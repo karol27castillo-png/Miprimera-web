@@ -29,6 +29,7 @@ Registro local de este repositorio. Se actualiza cada vez que se trabaja en la c
 4. Se creó `index.html`: página de productos regionales con portada, 6 productos de ejemplo, categorías, sección «Nosotros», contacto y estilos de impresión.
 5. Se validó el HTML con un analizador: etiquetas balanceadas, sin anclas rotas y un único correo de contacto.
 6. Se amplió `README.md` con descripción, inventario de contenido y bitácora.
+7. Se publicó el sitio con **GitHub Pages** desde la rama `main` (carpeta `/`). URL: `https://karol27castillo-png.github.io/Miprimera-web/`. Verificación: HTTP 200 y el título «Sabores de mi Tierra» presente en la página publicada.
 
 ---
 
@@ -50,4 +51,5 @@ Registro local de este repositorio. Se actualiza cada vez que se trabaja en la c
 - [ ] Definir precios, stock y fotos reales de cada producto.
 - [ ] Revisar si hay archivos de la aplicación en otra ubicación para subirlos.
 - [ ] Hacer `git add` / `git commit` / `git push` de los cambios locales.
-- [ ] Definir si se publica con GitHub Pages.
+- [x] Definir si se publica con GitHub Pages.
+  - Publicado: `https://karol27castillo-png.github.io/Miprimera-web/` (rama `main`, carpeta `/`).
