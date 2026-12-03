@@ -31,6 +31,7 @@ Registro local de este repositorio. Se actualiza cada vez que se trabaja en la c
 6. Se amplió `README.md` con descripción, inventario de contenido y bitácora.
 7. Se publicó el sitio con **GitHub Pages** desde la rama `main` (carpeta `/`). URL: `https://karol27castillo-png.github.io/Miprimera-web/`. Verificación: HTTP 200 y el título «Sabores de mi Tierra» presente en la página publicada.
 8. Por pedido del usuario se cambió el nombre del sitio a **«El mejor sabor catamarqueño»**. Se actualizaron el `<title>`, el logotipo del encabezado (inicial «E») y el pie de página. Ya no queda ninguna referencia a «Sabores de mi Tierra» en `index.html`.
+9. Nuevo cambio de nombre del sitio a **«Tierra Mia»**. Se actualizaron el `<title>`, el logotipo del encabezado (inicial «T»), el texto del favicon y el pie de página. Verificación: no quedan referencias a «El mejor sabor catamarqueño» en `index.html`.
 
 ---
 
@@ -40,7 +41,7 @@ Registro local de este repositorio. Se actualiza cada vez que se trabaja en la c
 |---|---|---|
 | `Historial.md` | Creado | Este registro local. |
 | `README.md` | Modificado | Se conservó el texto original y se agregaron descripción, inventario y bitácora. |
-| `index.html` | Modificado | Página de productos regionales, responsive, CSS embebido y sin recursos externos. Productos y contacto de ejemplo. Nombre del sitio cambiado a «El mejor sabor catamarqueño». |
+| `index.html` | Modificado | Página de productos regionales, responsive, CSS embebido y sin recursos externos. Productos y contacto de ejemplo. Nombre del sitio cambiado a «Tierra Mia». |
 
 ---
 

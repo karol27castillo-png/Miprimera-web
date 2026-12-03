@@ -24,6 +24,7 @@ Página de muestra para vender **productos regionales** (dulces, quesillos, miel
 - Se validó el HTML: etiquetas balanceadas, sin anclas rotas y un único correo de contacto.
 - Los datos de contacto y los productos son de ejemplo: falta reemplazar el número de WhatsApp, los precios y las fotos reales.
 - Se cambió el nombre del sitio a **«El mejor sabor catamarqueño»** (título, encabezado y pie de página).
+- Por pedido del usuario, el nombre pasó a **«Tierra Mia»**. Se actualizaron el `<title>`, el logotipo del encabezado (inicial «T»), el favicon y el pie de página.
 
 ## Próximos pasos
 
